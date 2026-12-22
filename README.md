@@ -2,6 +2,8 @@
 
 **ExpenseTracker** is a 100% on-device Progressive Web App (PWA) that extracts, categorizes, and tracks expenses from **receipt images** (`JPG`, `PNG`, `WebP`) and **PDFs** (both digital and scanned) — directly inside your browser with no backend server or API keys required.
 
+![ExpenseTracker Screenshot](docs/tracker_pwa.png)
+
 It combines:
 - **PaddleOCR (`ppu-paddle-ocr` + `onnxruntime-web`)** for accurate local line-by-line OCR on receipts, tables, and payment slips.
 - **PDF.js (`pdfjs-dist`)** for reading digital PDF text, with automatic fallback to PaddleOCR for scanned PDFs.
